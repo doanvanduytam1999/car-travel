@@ -138,7 +138,7 @@ export function ItineraryPlannerForm() {
             </h3>
             <Card className="mt-4 bg-primary/5">
                 <CardContent className="p-6 prose max-w-none">
-                    <p>{recommendation}</p>
+                    <div dangerouslySetInnerHTML={{ __html: recommendation.replace(/\n/g, '<br />') }} />
                 </CardContent>
             </Card>
         </div>
