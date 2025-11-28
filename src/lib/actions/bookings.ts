@@ -56,7 +56,7 @@ export async function createBooking(prevState: State, formData: FormData): Promi
     });
 
     return {
-      message: 'Gửi thông tin thành công! Anh Nhân sẽ liên hệ lại sớm.',
+      message: 'Gửi thông tin thành công! Anh Mén sẽ liên hệ lại sớm.',
       success: true,
     };
   } catch (error) {

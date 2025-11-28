@@ -10,7 +10,7 @@ export default function Footer() {
           <div>
             <h3 className="text-lg font-bold font-headline">{SITE_NAME}</h3>
             <p className="mt-2 text-sm opacity-80">
-              Dịch vụ xe riêng, đưa đón sân bay và tour du lịch cá nhân tại Phú Quốc.
+              Dịch vụ xe riêng, đưa đón sân bay và tour du lịch cá Mén tại Phú Quốc.
             </p>
           </div>
           <div>

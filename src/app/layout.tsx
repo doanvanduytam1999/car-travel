@@ -6,7 +6,7 @@ import { Toaster } from '@/components/ui/toaster';
 import StickyContactButtons from '@/components/common/StickyContactButtons';
 import './globals.css';
 
-const siteDescription = `Dịch vụ xe riêng và đưa đón sân bay Phú Quốc. Anh Nhân, tài xế địa phương, cung cấp các tour riêng và đưa đón khách sạn, resort. Đặt xe ngay!`;
+const siteDescription = `Dịch vụ xe riêng và đưa đón sân bay Phú Quốc. Anh Mén, tài xế địa phương, cung cấp các tour riêng và đưa đón khách sạn, resort. Đặt xe ngay!`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

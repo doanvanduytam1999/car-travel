@@ -45,7 +45,7 @@ export default function PricingPage() {
       <div className="max-w-4xl mx-auto mt-4 text-center">
         <div className="inline-flex items-center gap-2 bg-yellow-100 text-yellow-800 border border-yellow-300 rounded-lg p-3 text-sm">
             <AlertCircle className="h-5 w-5"/>
-            <span>Giá có thể thay đổi theo mùa, lễ Tết. Anh Nhân sẽ xác nhận giá chính xác khi bạn liên hệ.</span>
+            <span>Giá có thể thay đổi theo mùa, lễ Tết. Anh Mén sẽ xác nhận giá chính xác khi bạn liên hệ.</span>
         </div>
       </div>
       

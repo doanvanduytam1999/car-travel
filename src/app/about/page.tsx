@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 const commitments = [
   { icon: <Award className="h-6 w-6 text-primary" />, text: 'Đúng giờ, rõ ràng, không phát sinh chi phí bất ngờ.'},
   { icon: <Heart className="h-6 w-6 text-primary" />, text: 'Tư vấn lịch trình tận tâm theo đúng nhu cầu và sở thích của từng gia đình.'},
-  { icon: <Users className="h-6 w-6 text-primary" />, text: 'Tôn trọng sự riêng tư và trải nghiệm cá nhân của khách hàng.'},
+  { icon: <Users className="h-6 w-6 text-primary" />, text: 'Tôn trọng sự riêng tư và trải nghiệm cá Mén của khách hàng.'},
 ]
 
 export default function AboutPage() {

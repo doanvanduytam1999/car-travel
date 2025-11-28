@@ -10,7 +10,7 @@ import { SITE_NAME } from '@/lib/constants';
 
 export const metadata: Metadata = {
   title: 'Dịch Vụ Xe Riêng & Tour Phú Quốc',
-  description: 'Khám phá các dịch vụ xe riêng, đưa đón sân bay, thuê xe theo giờ và tour du lịch riêng tại Phú Quốc được cung cấp bởi tài xế địa phương Anh Nhân.',
+  description: 'Khám phá các dịch vụ xe riêng, đưa đón sân bay, thuê xe theo giờ và tour du lịch riêng tại Phú Quốc được cung cấp bởi tài xế địa phương Anh Mén.',
   openGraph: {
     title: `Dịch Vụ Xe Riêng & Tour Phú Quốc | ${SITE_NAME}`,
     description: 'Các dịch vụ vận chuyển và tour du lịch chuyên nghiệp, linh hoạt tại Phú Quốc.',
@@ -42,7 +42,7 @@ const services: Service[] = [
     {
     id: 'dining-transport',
     title: 'Đưa đón đi ăn uống/vui chơi',
-    description: 'Cần xe đi ăn hải sản ở làng chài, ghé quán cafe view đẹp hay đi bar buổi tối? Anh Nhân sẵn sàng phục vụ các cuốc xe ngắn.',
+    description: 'Cần xe đi ăn hải sản ở làng chài, ghé quán cafe view đẹp hay đi bar buổi tối? Anh Mén sẵn sàng phục vụ các cuốc xe ngắn.',
     href: '/contact',
     imagePlaceholderId: 'dining-transport-service'
   },

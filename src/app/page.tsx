@@ -63,7 +63,7 @@ export default function Home() {
       <section id="booking-form" className="py-16 bg-background">
         <div className="container mx-auto px-4">
           <SectionTitle
-            title="Để lại thông tin, anh Nhân sẽ liên hệ lại"
+            title="Để lại thông tin, anh Mén sẽ liên hệ lại"
             subtitle="Gửi yêu cầu đặt xe hoặc tư vấn lịch trình"
           />
           <div className="max-w-2xl mx-auto mt-8">

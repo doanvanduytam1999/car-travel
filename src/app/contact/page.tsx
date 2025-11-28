@@ -8,7 +8,7 @@ import { JsonLd } from '@/components/common/JsonLd';
 
 export const metadata: Metadata = {
   title: 'Liên Hệ & Đặt Xe',
-  description: 'Liên hệ với Anh Nhân để đặt xe riêng, xe đưa đón sân bay hoặc yêu cầu tour riêng tại Phú Quốc. Hỗ trợ qua điện thoại, Zalo và email.',
+  description: 'Liên hệ với Anh Mén để đặt xe riêng, xe đưa đón sân bay hoặc yêu cầu tour riêng tại Phú Quốc. Hỗ trợ qua điện thoại, Zalo và email.',
   openGraph: {
     title: `Liên Hệ & Đặt Xe | ${SITE_NAME}`,
     description: 'Đặt xe nhanh chóng và nhận tư vấn lịch trình miễn phí.',
@@ -29,7 +29,7 @@ export default function ContactPage() {
         description: 'Dịch vụ taxi, xe riêng và tour du lịch tại Phú Quốc',
         provider: {
             '@type': 'Person',
-            name: 'Anh Nhân'
+            name: 'Anh Mén'
         },
         areaServed: {
             '@type': 'Place',
@@ -52,7 +52,7 @@ export default function ContactPage() {
         <div>
           <h3 className="text-2xl font-bold mb-4">Các cách liên hệ</h3>
           <p className="text-muted-foreground mb-6">
-            Bạn có thể liên hệ trực tiếp với Anh Nhân qua các kênh dưới đây để được tư vấn nhanh nhất, hoặc điền vào form bên cạnh để gửi yêu cầu chi tiết.
+            Bạn có thể liên hệ trực tiếp với Anh Mén qua các kênh dưới đây để được tư vấn nhanh nhất, hoặc điền vào form bên cạnh để gửi yêu cầu chi tiết.
           </p>
           <div className="space-y-4">
             {contactMethods.map(method => (

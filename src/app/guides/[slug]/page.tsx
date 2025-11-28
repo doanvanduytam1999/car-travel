@@ -65,7 +65,7 @@ export default function GuidePostPage({ params }: Props) {
         <Card className="mt-12 bg-primary/5 border-primary/20">
           <CardContent className="p-6">
             <p className="text-center">
-              Nếu bạn cần xe đưa đón hoặc thuê xe riêng có tài xế đi các địa điểm trên, bạn có thể liên hệ anh Nhân qua nút Gọi/Zalo ở góc màn hình hoặc thông tin bên dưới nhé.
+              Nếu bạn cần xe đưa đón hoặc thuê xe riêng có tài xế đi các địa điểm trên, bạn có thể liên hệ anh Mén qua nút Gọi/Zalo ở góc màn hình hoặc thông tin bên dưới nhé.
             </p>
             <div className="flex justify-center gap-4 mt-4">
                 <a href={`tel:${PHONE_NUMBER_DISPLAY}`} className="flex items-center gap-2 hover:text-accent transition-colors">

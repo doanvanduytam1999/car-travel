@@ -21,7 +21,7 @@ const features = [
   {
     icon: <Smile className="w-8 h-8 text-primary" />,
     title: 'Có thể làm tour guide riêng',
-    description: 'Nếu bạn thuê xe cả ngày, anh Nhân có thể gợi ý lịch trình, giới thiệu địa điểm, chụp hình giúp và dẫn đi ăn đúng chỗ ngon.',
+    description: 'Nếu bạn thuê xe cả ngày, anh Mén có thể gợi ý lịch trình, giới thiệu địa điểm, chụp hình giúp và dẫn đi ăn đúng chỗ ngon.',
   },
 ];
 
@@ -29,7 +29,7 @@ export default function WhyChooseUs() {
   return (
     <section className="py-16 md:py-24 bg-background">
       <div className="container mx-auto px-4">
-        <SectionTitle title="Vì sao chọn dịch vụ của Anh Nhân?" />
+        <SectionTitle title="Vì sao chọn dịch vụ của Anh Mén?" />
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mt-12">
           {features.map((feature) => (
             <Card key={feature.title} className="text-center shadow-md hover:shadow-xl transition-shadow duration-300">

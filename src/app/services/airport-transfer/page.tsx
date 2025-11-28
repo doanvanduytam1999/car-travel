@@ -25,7 +25,7 @@ const pricing = [
 const faqs = [
     {
         question: 'Nếu chuyến bay của tôi bị trễ thì sao?',
-        answer: 'Anh Nhân sẽ theo dõi mã chuyến bay của bạn. Dù bay đến sớm hay muộn, tài xế vẫn sẽ chờ bạn ở cổng ra mà không tính thêm phí.'
+        answer: 'Anh Mén sẽ theo dõi mã chuyến bay của bạn. Dù bay đến sớm hay muộn, tài xế vẫn sẽ chờ bạn ở cổng ra mà không tính thêm phí.'
     },
     {
         question: 'Có phụ thu nếu chờ lâu không?',
@@ -48,7 +48,7 @@ export default function AirportTransferPage() {
       <div className="grid md:grid-cols-2 gap-12 mt-12 items-start">
         <div className="prose max-w-full">
           <p className="lead">
-            Bắt đầu kỳ nghỉ của bạn tại Phú Quốc một cách suôn sẻ và thoải mái nhất. Dịch vụ đưa đón sân bay của Anh Nhân đảm bảo bạn không phải lo lắng về việc tìm xe, mặc cả hay lạc đường.
+            Bắt đầu kỳ nghỉ của bạn tại Phú Quốc một cách suôn sẻ và thoải mái nhất. Dịch vụ đưa đón sân bay của Anh Mén đảm bảo bạn không phải lo lắng về việc tìm xe, mặc cả hay lạc đường.
           </p>
           <ul>
             {[

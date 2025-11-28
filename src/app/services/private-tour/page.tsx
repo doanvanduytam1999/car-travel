@@ -28,7 +28,7 @@ export default function PrivateTourPage() {
         <div className="grid md:grid-cols-2 gap-12 mt-12 items-center">
           <div className="prose max-w-full">
             <p className="lead">
-              Thay vì đi theo các tour ghép đông đúc và gò bó, hãy chọn tour riêng để có một trải nghiệm Phú Quốc trọn vẹn và đáng nhớ nhất. Anh Nhân không chỉ là tài xế, mà còn là người bạn đồng hành, người hướng dẫn viên địa phương nhiệt tình.
+              Thay vì đi theo các tour ghép đông đúc và gò bó, hãy chọn tour riêng để có một trải nghiệm Phú Quốc trọn vẹn và đáng nhớ nhất. Anh Mén không chỉ là tài xế, mà còn là người bạn đồng hành, người hướng dẫn viên địa phương nhiệt tình.
             </p>
             <h3 className="font-bold font-headline">Tại sao nên chọn tour riêng?</h3>
             <div className="my-4 space-y-3">
@@ -52,7 +52,7 @@ export default function PrivateTourPage() {
                     <div>
                         <h4 className="font-bold font-headline text-lg">Tư vấn lịch trình miễn phí</h4>
                         <p className="text-sm mt-1">
-                        Bạn chưa biết đi đâu, chơi gì? Hãy chia sẻ sở thích của bạn (tắm biển, khám phá lịch sử, ăn uống, check-in...), Anh Nhân sẽ gợi ý một lịch trình phù hợp nhất.
+                        Bạn chưa biết đi đâu, chơi gì? Hãy chia sẻ sở thích của bạn (tắm biển, khám phá lịch sử, ăn uống, check-in...), Anh Mén sẽ gợi ý một lịch trình phù hợp nhất.
                         </p>
                         <Button asChild size="sm" className="mt-4">
                             <Link href="/itinerary-planner">
@@ -62,7 +62,7 @@ export default function PrivateTourPage() {
                     </div>
                 </div>
             </div>
-             <p className="text-sm text-muted-foreground mt-4">*Lưu ý: Giá tour riêng chỉ bao gồm chi phí xe và tài xế. Vé tham quan, ăn uống và các chi phí cá nhân khác không bao gồm.</p>
+             <p className="text-sm text-muted-foreground mt-4">*Lưu ý: Giá tour riêng chỉ bao gồm chi phí xe và tài xế. Vé tham quan, ăn uống và các chi phí cá Mén khác không bao gồm.</p>
           </div>
 
           <div>

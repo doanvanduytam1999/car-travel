@@ -15,7 +15,7 @@ export default function HeroHome() {
           Xe riêng, tài xế địa phương – đưa đón sân bay, khách sạn, resort và tour riêng theo yêu cầu.
         </p>
         <p className="max-w-3xl mx-auto text-md text-foreground/70 mb-8">
-          Anh Nhân – tài xế Grab, đối tác công ty vận tải tại Phú Quốc, rành đường và chỗ ăn chơi địa phương.
+          Anh Mén – tài xế Grab, đối tác công ty vận tải tại Phú Quốc, rành đường và chỗ ăn chơi địa phương.
         </p>
         <div className="flex flex-wrap justify-center gap-4">
           <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground shadow-lg">

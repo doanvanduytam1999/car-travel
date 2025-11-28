@@ -33,7 +33,7 @@ export default function Header() {
       <div className="container flex h-16 max-w-7xl items-center justify-between mx-auto px-4">
         <Link href="/" className="flex items-center gap-2" onClick={() => setIsOpen(false)}>
           <Car className="h-6 w-6 text-primary" />
-          <span className="font-bold font-headline text-lg">{SITE_NAME}</span>
+          <span className="font-bold font-headline text-lg text-center">{SITE_NAME}</span>
         </Link>
 
         {isMobile ? (

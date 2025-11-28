@@ -12,7 +12,7 @@ import type { Review } from '@/lib/types';
 
 const reviews: Review[] = [
   {
-    quote: 'Gia đình mình đi Phú Quốc 3 ngày, anh Nhân vừa chở đi chơi vừa giới thiệu quán ăn ngon. Rất nhiệt tình và đúng giờ.',
+    quote: 'Gia đình mình đi Phú Quốc 3 ngày, anh Mén vừa chở đi chơi vừa giới thiệu quán ăn ngon. Rất nhiệt tình và đúng giờ.',
     author: 'Anh T.',
     location: 'Hà Nội',
   },
@@ -27,7 +27,7 @@ const reviews: Review[] = [
     location: 'Đà Nẵng',
   },
   {
-    quote: 'Dịch vụ rất tốt. Anh Nhân còn giúp gia đình mình chụp được nhiều ảnh đẹp. Sẽ giới thiệu cho bạn bè.',
+    quote: 'Dịch vụ rất tốt. Anh Mén còn giúp gia đình mình chụp được nhiều ảnh đẹp. Sẽ giới thiệu cho bạn bè.',
     author: 'Gia đình chị L.',
     location: 'Cần Thơ',
   },

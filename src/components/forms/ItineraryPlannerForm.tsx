@@ -120,7 +120,7 @@ export function ItineraryPlannerForm() {
       {isLoading && (
         <div className="mt-8 text-center">
             <Loader2 className="mx-auto h-8 w-8 animate-spin text-primary" />
-            <p className="mt-2 text-muted-foreground">Trí tuệ nhân tạo đang phân tích yêu cầu của bạn...</p>
+            <p className="mt-2 text-muted-foreground">Trí tuệ Mén tạo đang phân tích yêu cầu của bạn...</p>
         </div>
       )}
 

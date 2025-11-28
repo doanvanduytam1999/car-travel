@@ -1,5 +1,5 @@
-export const SITE_NAME = 'Xe Riêng Phú Quốc - Anh Nhân';
-export const OWNER_NAME = 'Anh Nhân';
+export const SITE_NAME = 'Xe Riêng Phú Quốc - Anh Mén';
+export const OWNER_NAME = 'Anh Mén';
 
 // IMPORTANT: Replace with your actual domain before deployment
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
@@ -8,7 +8,7 @@ export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:30
 export const PHONE_NUMBER = '+84901234567';
 export const PHONE_NUMBER_DISPLAY = '0901.234.567';
 export const ZALO_LINK = 'https://zalo.me/84901234567';
-export const EMAIL_ADDRESS = 'nhan.driver.pq@example.com';
+export const EMAIL_ADDRESS = 'men.driver.pq@example.com';
 
 export const navLinks = [
   { href: '/', label: 'Trang chủ' },

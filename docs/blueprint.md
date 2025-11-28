@@ -1,4 +1,4 @@
-# **App Name**: Xe Riêng Phú Quốc - Anh Nhân
+# **App Name**: Xe Riêng Phú Quốc - Anh Mén
 
 ## Core Features:
 
@@ -8,7 +8,7 @@
 - Content Management for Guides: Allows creation and display of Vietnamese-language travel guides/blog posts to attract users with relevant local information.
 - SEO Optimization: Generates sitemap.xml and robots.txt, utilizes semantic HTML and proper metadata for each page (titles, descriptions) to improve search engine rankings, all content will be added as structured data in JSON-LD format
 - Mobile-First Responsive Design: Ensures optimal viewing experience across various devices.
-- Personalized Itinerary Recommendations: Suggest itinerary options powered by a generative AI tool tailored to a user's booking request, allowing Nhân to propose relevant plans based on location, time of year, user preferences etc.
+- Personalized Itinerary Recommendations: Suggest itinerary options powered by a generative AI tool tailored to a user's booking request, allowing Mén to propose relevant plans based on location, time of year, user preferences etc.
 
 ## Style Guidelines:
 
