@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "airport-transfer-service",
+      "description": "Image for airport transfer service",
+      "imageUrl": "https://images.unsplash.com/photo-1708275771888-c4e72cf8fa75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhaXJwb3J0JTIwYXJyaXZhbHxlbnwwfHx8fDE3NjQyMTM1NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "airport arrival"
+    },
+    {
+      "id": "private-car-service",
+      "description": "Image for private car service",
+      "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXIlMjByb2FkfGVufDB8fHx8MTc2NDI5Njg2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car road"
+    },
+    {
+      "id": "private-tour-service",
+      "description": "Image for private tour service",
+      "imageUrl": "https://images.unsplash.com/photo-1432889490240-84df33d47091?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxiZWFjaCUyMGxhbmRzY2FwZXxlbnwwfHx8fDE3NjQyNDUyNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beach landscape"
+    },
+    {
+      "id": "dining-transport-service",
+      "description": "Image for transport to restaurants",
+      "imageUrl": "https://images.unsplash.com/photo-1457460866886-40ef8d4b42a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxyZXN0YXVyYW50JTIwZm9vZHxlbnwwfHx8fDE3NjQyNDQwMzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "restaurant food"
+    },
+    {
+      "id": "guide-seafood",
+      "description": "Image for seafood guide",
+      "imageUrl": "https://images.unsplash.com/photo-1704797390447-862d022943f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzZWFmb29kJTIwcGxhdHRlcnxlbnwwfHx8fDE3NjQyODY1NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "seafood platter"
+    },
+    {
+      "id": "guide-3-day-itinerary",
+      "description": "Image for 3-day itinerary guide",
+      "imageUrl": "https://images.unsplash.com/photo-1681071223080-a5ab229cdec5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwaHUlMjBxdW9jJTIwbWFwfGVufDB8fHx8MTc2NDI5Njg2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "phu quoc map"
+    },
+    {
+      "id": "guide-vinwonders",
+      "description": "Image for VinWonders guide",
+      "imageUrl": "https://images.unsplash.com/photo-1656647657563-ae3274b59492?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhbXVzZW1lbnQlMjBwYXJrfGVufDB8fHx8MTc2NDI5Njg2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "amusement park"
+    }
+  ]
 }
